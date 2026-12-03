@@ -1,0 +1,8 @@
+node_modules/
+package-lock.json
+lex.yy.c
+y.tab.c
+y.tab.h
+*.exe
+*.out
+*.o
